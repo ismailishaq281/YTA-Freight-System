@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#FFFFFF"/>
+  <g font-family="Montserrat, Arial, sans-serif" font-weight="900" font-style="italic" font-size="44">
+    <text x="-1" y="44" fill="#1B365D">Y</text>
+    <text x="22" y="44" fill="#1B365D">T</text>
+    <text x="44" y="44" fill="#636B78">A</text>
+  </g>
+  <rect x="4" y="50" width="44" height="3" fill="#1B365D"/>
+</svg>
